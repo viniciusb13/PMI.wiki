@@ -9,6 +9,3 @@ https://www.figma.com/file/z8VIusgPMxhZNhRiZhI7yd/Prot%C3%B3tipo?type=design&nod
 
 ## Canvas
 https://miro.com/app/board/uXjVP_EqKIM=/
-
-## Equipe
-Gabriel Vettorazzi e Vinicius Besen
